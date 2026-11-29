@@ -42,7 +42,7 @@
     "typecheck": "effect-tsgo tsrs --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@effect/sql-sqlite-do": "4.1.0",
+    "@effect/sql-sqlite-do": "4.1.6",
     "@yielded/sync": "workspace:*"
   },
   "devDependencies": {
